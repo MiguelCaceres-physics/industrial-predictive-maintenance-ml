@@ -107,6 +107,6 @@ Example response:
 
 The trained models were compared using precision, recall, F1-score and ROC-AUC.  
 The best model was selected according to F1-score due to the class imbalance of the failure detection problem.
-![Model metrics comparison](reports/figures/model_metrics_comparison.png)
-![Confusion matrix](reports/figures/confusion_matrix.png)
-![ROC curve](reports/figures/roc_curve.png)
+![Model metrics comparison](src/reports/figures/model_metrics_comparison.png)
+![Confusion matrix](src/reports/figures/confusion_matrix.png)
+![ROC curve](src/reports/figures/roc_curve.png)
