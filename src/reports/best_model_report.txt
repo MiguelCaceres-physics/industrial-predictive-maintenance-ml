@@ -1,0 +1,24 @@
+Industrial Predictive Maintenance ML
+====================================
+
+Best model: hist_gradient_boosting
+
+Model metrics:
+                 model  accuracy  precision   recall       f1  roc_auc
+   logistic_regression    0.8245   0.141772 0.823529 0.241901 0.906954
+         random_forest    0.9790   0.709677 0.647059 0.676923 0.959563
+hist_gradient_boosting    0.9880   0.907407 0.720588 0.803279 0.975772
+
+Confusion matrix:
+[[1927    5]
+ [  19   49]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.99      1.00      0.99      1932
+           1       0.91      0.72      0.80        68
+
+    accuracy                           0.99      2000
+   macro avg       0.95      0.86      0.90      2000
+weighted avg       0.99      0.99      0.99      2000

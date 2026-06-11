@@ -1,0 +1,32 @@
+```gitignore
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos grandes o locales
+data/raw/
+data/processed/
+
+# Modelos entrenados
+models/*.pkl
+models/*.joblib
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
